@@ -1,0 +1,38 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faqja ime</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      text-align: center;
+      color: white;
+      padding: 50px;
+    }
+    .box {
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 15px;
+    }
+    img {
+      width: 120px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <img src="https://via.placeholder.com/120">
+  <h1>Unë jam Ardian</h1>
+  <p>Mirësevini në faqen time 👋</p>
+  <p>Kjo është web faqja ime e parë</p>
+
+  <h3>Kontakt</h3>
+  <p>Email: test@test.com</p>
+</div>
+
+</body>
+</html>
